@@ -1,4 +1,4 @@
-# EquityAnalysisTool
+# Equity Analysis Tool
 
 ![tests](https://github.com/hguidon-hub/Equity-Analysis-Tool/actions/workflows/tests.yml/badge.svg)
 
